@@ -51,8 +51,9 @@
 \- \[Lyadin Evgeni](https://github.com/Rakyla)
 Kurchakov D.I. (**https://github.com/mintor18-debug)**
 
-- [Анастасия Епишина](https://github.com/Anastasia953359)
+* [Анастасия Епишина](https://github.com/Anastasia953359)
+* [Комаров Вадим](https://github.com/Vadimo4ka)
+* [Мюзиев Максим](https://github.com/bbububububububububuu)
+* [Куков Георгий](https://github.com/GrigoriShoebill)
+* \- \[Kirill Fedotov](https://github.com/svyazany)
 
-- [Комаров Вадим](https://github.com/Vadimo4ka)
-- [Мюзиев Максим](https://github.com/bbububububububububuu)
-- [Куков Георгий](https://github.com/GrigoriShoebill)
