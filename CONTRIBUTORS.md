@@ -28,6 +28,8 @@
 
 ## Egorova A.R. (zachtest) https://github.com/AlIsa1987-student?tab=repositories
 
+Корытов Кирилл (https://github.com/YoGoSe)
+
 \-[Loginov D.A.](https://github.com/dmitriylog)
 [Saralidze M. R.](https://github.com/margaritasaralidze2006-oss)
 -[Ivleva D.A.](https://github.com/Mamedky)
@@ -51,8 +53,10 @@
 \- \[Lyadin Evgeni](https://github.com/Rakyla)
 Kurchakov D.I. (**https://github.com/mintor18-debug)**
 
-- [Анастасия Епишина](https://github.com/Anastasia953359)
+* [Анастасия Епишина](https://github.com/Anastasia953359)
+* [Комаров Вадим](https://github.com/Vadimo4ka)
+* [Мюзиев Максим](https://github.com/bbububububububububuu)
+* [Куков Георгий](https://github.com/GrigoriShoebill)
 
-- [Комаров Вадим](https://github.com/Vadimo4ka)
-- [Мюзиев Максим](https://github.com/bbububububububububuu)
-- [Куков Георгий](https://github.com/GrigoriShoebill)
+
+
